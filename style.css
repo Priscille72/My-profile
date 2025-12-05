@@ -1,0 +1,150 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Open+Sans:wght@300;400;600&display=swap');
+
+body {
+    background-color:  #955035;
+    color: #3F3F3F;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2, h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: bold;
+    color: #5A3E36;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 32px;
+    font-weight: 600;
+}
+
+h2 {
+    font-size: 26px;
+    font-weight: 600;
+}
+
+h3 {
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.container {
+    width: 90%;
+    max-width: 800px;
+    margin: 30px auto;
+}
+
+.presentation {
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 25px 0;
+    box-shadow: 0px 3px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+#profil {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 20px auto;
+    display: block;
+}
+
+.box {
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 25px 0;
+    box-shadow: 0px 3px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.section-img {
+    width: 90%;
+    max-width: 350px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+a {
+    color: #B56550;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #5A3E36;
+}
+
+/* Bouton pour le restaurant */
+.link-btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 18px;
+    background-color: #B56550;
+    color: white;
+    border-radius: 8px;
+}
+
+.link-btn:hover {
+    background-color: #0077b5; /* corrigé : un seul # */
+}
+
+.social-links {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.social-links a {
+    display: inline-block;
+    margin: 5px 12px;
+    font-size: 18px;
+    background-color: #ffffff;   
+    width: 40px;                 
+    height: 40px;                
+    line-height: 40px;           
+    text-align: center;         
+    border-radius: 5px;    
+}
+
+.fa {
+    color: #3b5998;
+    font-size: 30px; /* corrigé : ajout unité */
+}
+
+.footer-défilant {
+    color: #000000;              
+    font-weight: bold;           
+}
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 26px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    #profil {
+        width: 140px;
+        height: 140px;
+    }
+
+    .box {
+        padding: 15px;
+    }
+
+    .section-img {
+        max-width: 260px;
+    }
+}
